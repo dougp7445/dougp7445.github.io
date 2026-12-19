@@ -1,0 +1,3 @@
+- number: 256
+  title: "Open a showcase update PR on the site when a PR merges"
+  merged: "2026-12-19"
