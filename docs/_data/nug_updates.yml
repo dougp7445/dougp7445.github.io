@@ -1,3 +1,5 @@
 # Merged Nug The Pirate pull requests, newest first. The NugThePirate repo's
 # "Propose showcase update" workflow adds to this list.
-[]
+- number: 257
+  title: "Point the showcase update workflow at the site's docs folder"
+  merged: "2026-12-19"
