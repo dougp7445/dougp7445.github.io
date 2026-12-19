@@ -8,7 +8,7 @@ description: A 2D top-down adventure game written in C++23 on SDL3.
 
 # Nug The Pirate
 
-Nug is a small pirate with big plans. **Nug The Pirate** is a 2D adventure
+Nug is a kobold with dreams of becoming a famous pirate. **Nug The Pirate** is a 2D adventure
 game where Nug sneaks, picks locks, dodges traps and fights through caves and
 forests full of kobolds, cave bugs and other trouble.
 
@@ -58,6 +58,14 @@ The game comes with two editors, built from the same engine:
   enemies, spawn points and patrol routes.
 - **Sprite Editor**: draw and animate the game's sprites, from Nug himself
   to potions, keys and blood splatters.
+
+{% if site.data.nug_updates and site.data.nug_updates.size > 0 %}
+## Recent updates
+
+{% for update in site.data.nug_updates limit: 10 %}
+- **{{ update.merged }}**: {{ update.title | escape }}
+{% endfor %}
+{% endif %}
 
 ## Under the hood
 
