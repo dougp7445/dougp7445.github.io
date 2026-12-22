@@ -62,9 +62,13 @@ The game comes with two editors, built from the same engine:
 {% if site.data.nug_updates and site.data.nug_updates.size > 0 %}
 ## Recent updates
 
-{% for update in site.data.nug_updates limit: 10 %}
-- **{{ update.merged }}**: {{ update.title | escape }}
-{% endfor %}
+<div role="region" aria-label="Recent updates" tabindex="0" style="max-height: 8em; overflow-y: auto; margin: 0 0 20px; padding: 0.75em 1em; border: 1px solid #e5e5e5; border-radius: 4px;">
+<ul style="margin: 0; padding-left: 1.25em;">
+{%- for update in site.data.nug_updates %}
+<li><strong>{{ update.merged }}</strong>: {{ update.title | escape }}</li>
+{%- endfor %}
+</ul>
+</div>
 {% endif %}
 
 ## Under the hood
