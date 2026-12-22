@@ -1,5 +1,8 @@
 # Merged Nug The Pirate pull requests, newest first. The NugThePirate repo's
 # "Propose showcase update" workflow adds to this list.
+- number: 262
+  title: "12 22 2026 audio coversion check"
+  merged: "2026-12-22"
 - number: 261
   title: "12 21 2026 saving and loading"
   merged: "2026-12-22"
