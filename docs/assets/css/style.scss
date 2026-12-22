@@ -1,0 +1,63 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+// Dark colors on top of the Minimal theme. Screen only, so printing stays light.
+@media screen {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #15171c;
+    color: #b4bac4;
+  }
+
+  h1, h2, h3, h4, h5, h6, strong, dt, th {
+    color: #eceff4;
+  }
+
+  a {
+    color: #6cb6ff;
+  }
+
+  a:hover, a:focus {
+    color: #a5d3ff;
+  }
+
+  a small, a:hover small {
+    color: #9aa1ac;
+  }
+
+  code, pre {
+    color: #d5dae2;
+  }
+
+  pre {
+    background: #1e2128;
+  }
+
+  pre, th, td, blockquote, section {
+    border-color: #353a45;
+  }
+
+  hr {
+    background: #353a45;
+  }
+}
+
+.updates {
+  max-height: 8em;
+  overflow-y: auto;
+  margin: 0 0 20px;
+  padding: 0.75em 1em;
+  border: 1px solid #e5e5e5;
+  border-radius: 4px;
+}
+
+@media screen {
+  .updates {
+    border-color: #353a45;
+  }
+}
