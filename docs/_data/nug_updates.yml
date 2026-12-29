@@ -1,5 +1,8 @@
 # Merged Nug The Pirate pull requests, newest first. The NugThePirate repo's
 # "Propose showcase update" workflow adds to this list.
+- number: 269
+  title: "12 28 2026 block update only what changed"
+  merged: "2026-12-29"
 - number: 268
   title: "12 27 2026 pickpocket"
   merged: "2026-12-28"
